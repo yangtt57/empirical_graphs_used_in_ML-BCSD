@@ -1,0 +1,56 @@
+{
+    "common": {
+        "gin_net": {
+            "num_layers": 5,
+            "num_mlp_layers": 2,
+            "train_eps": true,
+            "output_mode": "last"
+        },
+        "encoder": {
+            "name": "mlp"
+        },
+        "aggr": {
+            "name": "msoftv2",
+            "msoftv2": {
+                "num_querys": 6,
+                "hidden_channels": 64,
+                "n_node_trans": 1,
+                "n_agg_trans": 1,
+                "q_scale": 1.0
+            }
+        },
+        "used_subgraphs": [
+            1,
+            2,
+            3,
+            4
+        ],
+        "batch_size": 100,
+        "training": {
+            "mode": "batch_pair",
+            "loss": "cosine",
+            "gama": 10000000.0,
+            "margin": 0.1,
+            "batch_size": 80,
+            "n_sim_funcs": 2,
+            "print_after": 1250,
+            "max_num_nodes": 180000,
+            "max_num_edges": 360000
+        },
+        "tunning": {
+            "run_test": [
+                "last"
+            ]
+        }
+    },
+    "ddsg-opcxxx-gin": {
+        "repeating": 7,
+        "args": {
+            "feature_type": "ddsg_opc",
+            "feature_json_name": "graph_func_dict_opcxxx_ddsg.json",
+            "featuresdir": "${MLBCSD_DATA_ROOT}/Inputs",
+            "inputdir": "${MLBCSD_DATA_ROOT}/DBs/Dataset-1_common_pkl_filtered",
+            "model": "gin"
+        }
+    }
+}

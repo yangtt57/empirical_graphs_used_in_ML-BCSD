@@ -1,0 +1,6 @@
+{
+    "DB_TYPE": "XA+XO",
+    "N_POS": 1000,
+    "N_NEG_PER_POS": 100000,
+    "DATASET_INFO_CSV": "${MLBCSD_DATA_ROOT}/DBs/Dataset-1_common_pkl_filtered/testing_Dataset-1.csv"
+}

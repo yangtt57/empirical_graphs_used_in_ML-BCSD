@@ -1,0 +1,6 @@
+{
+    "DB_TYPE": "XO",
+    "N_POS": 1000,
+    "N_NEG_PER_POS": 10000,
+    "DATASET_INFO_CSV": "${MLBCSD_DATA_ROOT}/DBs/Dataset-2/testing_Dataset-2_with_size.csv"
+}

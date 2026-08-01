@@ -1,0 +1,9 @@
+{
+  "DATASET_INFO_CSV": "${MLBCSD_DATA_ROOT}/DBs/Dataset-3/testing_Dataset-3_with_size.csv",
+  "CVE_INFO_CSV": "${MLBCSD_DATA_ROOT}/DBs/Dataset-3/cve_data_export.csv",
+
+  "DB_TYPE": "XO",
+  "N_QUERIES": 1000,
+  "N_NEG_PER_POS": 100,
+  "XO_ARCH": "arm"
+}

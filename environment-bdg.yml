@@ -1,0 +1,21 @@
+name: ml-bcsd-bdg
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - pip
+  - click
+  - tqdm
+  - pip:
+      # Audited from the dedicated research-bdg environment. Keep this newer
+      # stack separate from the paper model environment (PyTorch 1.13.1).
+      - torch==2.7.1
+      - numpy==2.2.6
+      - scipy==1.15.3
+      - networkx==3.4.2
+      - sentence-transformers==5.0.0
+      - transformers==4.54.1
+      - huggingface-hub==0.34.3
+      - tokenizers==0.21.4
+      - safetensors==0.5.3
+      - einops==0.8.1

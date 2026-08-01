@@ -1,0 +1,42 @@
+cff-version: 1.2.0
+message: "If you use this artifact, please cite the paper below."
+type: software
+title: "Artifact for Revisiting Graph Representations for ML-Based Binary Code Similarity Detection: A Systematic Study"
+version: "camera-ready-2026"
+date-released: 2026-08-01
+repository-code: "https://github.com/yangtt57/empirical_graphs_used_in_ML-BCSD"
+doi: "10.1145/3832258"
+license: MIT
+authors:
+  - family-names: Yang
+    given-names: Tengteng
+  - family-names: Hu
+    given-names: Yikun
+  - family-names: Zhang
+    given-names: Jican
+  - family-names: Xue
+    given-names: Lei
+  - family-names: Fan
+    given-names: Ming
+  - family-names: Zhang
+    given-names: Liang
+preferred-citation:
+  type: article
+  title: "Revisiting Graph Representations for ML-Based Binary Code Similarity Detection: A Systematic Study"
+  authors:
+    - family-names: Yang
+      given-names: Tengteng
+    - family-names: Hu
+      given-names: Yikun
+    - family-names: Zhang
+      given-names: Jican
+    - family-names: Xue
+      given-names: Lei
+    - family-names: Fan
+      given-names: Ming
+    - family-names: Zhang
+      given-names: Liang
+  journal: "Proceedings of the ACM on Software Engineering"
+  volume: 3
+  year: 2026
+  doi: "10.1145/3832258"

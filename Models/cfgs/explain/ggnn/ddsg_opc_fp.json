@@ -1,0 +1,35 @@
+{
+  "common": {
+    "args": {
+      "dataset": "one",
+      "test_outdir": "last",
+      "featuresdir": "${MLBCSD_DATA_ROOT}/Inputs",
+      "feature_json_name": "graph_func_dict_opcxxx_ddsg.json"
+    }
+  },
+  "explaining": {
+    "is_explaining": true,
+    "args": {
+      "outputdir": "${MLBCSD_RESULTS_ROOT}/EXPs/ddsg-opcxxx/Output-ddsg-opcxxx-ggnn--0423_154212/0/",
+      "explain_data_path": "${MLBCSD_DATA_ROOT}/Inputs/explain/fp/ddsg_opc.pkl"
+    }
+  },
+  "explainer": {
+    "epochs": 100,
+    "lr": 0.01,
+    "edge_size": 0.005,
+    "edge_ent": 0.1,
+    "embed_loss_weight": 0.1,
+    "cf_loss_weight": 0.0,
+    "sim_loss_weight": 0.0,
+    "fidelity_loss_weight": 1.0,
+    "train_ratios": [
+      0.3,
+      0.5,
+      0.7,
+      0.9
+    ],
+    "batch_size": 50,
+    "max_pairs": null
+  }
+}

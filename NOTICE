@@ -1,0 +1,22 @@
+Third-party notices
+===================
+
+Portions of this repository are adapted from or derived from upstream projects
+that retain their original copyright and license terms. File-level headers in
+the corresponding source files take precedence for those files.
+
+Cisco Talos binary function similarity project
+---------------------------------------------
+Copyright (c) 2019-2022 Cisco Talos
+License: MIT
+
+SJTU NSSL Lab
+-------------
+Copyright (c) 2023 SJTU NSSL Lab
+License: MIT
+
+python-idb (Willi Ballenthin)
+----------------------------
+Portions related to IDB parsing helpers are adapted from
+https://github.com/williballenthin/python-idb
+License: Apache License 2.0
