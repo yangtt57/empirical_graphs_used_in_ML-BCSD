@@ -38,5 +38,11 @@ preferred-citation:
       given-names: Liang
   journal: "Proceedings of the ACM on Software Engineering"
   volume: 3
+  issue: "ISSTA"
+  month: 10
   year: 2026
+  identifiers:
+    - type: doi
+      value: "10.1145/3832258"
   doi: "10.1145/3832258"
+  notes: "Article ISSTA167"

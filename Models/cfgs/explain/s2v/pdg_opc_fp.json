@@ -10,7 +10,7 @@
   "explaining": {
     "is_explaining": true,
     "args": {
-      "outputdir": "${MLBCSD_RESULTS_ROOT}/EXPs/pdg-opcxxx-s2v/Output-pdg-opcxxx-s2v--0430_022644/0/",
+      "outputdir": "${MLBCSD_RESULTS_ROOT}/EXPs/pdg-opcxxx/s2v/0/",
       "explain_data_path": "${MLBCSD_DATA_ROOT}/Inputs/explain/fp/pdg_opc.pkl"
     }
   },

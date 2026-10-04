@@ -9,14 +9,26 @@ Cisco Talos binary function similarity project
 ---------------------------------------------
 Copyright (c) 2019-2022 Cisco Talos
 License: MIT
+https://github.com/Cisco-Talos/binary_function_similarity
 
-SJTU NSSL Lab
--------------
+SJTU NSSL Lab (HermesSim)
+-------------------------
 Copyright (c) 2023 SJTU NSSL Lab
 License: MIT
+https://github.com/NSSL-SJTU/HermesSim
+
+The HermesSim distribution also includes graph-matching-network fragments
+from Google DeepMind research (Apache License 2.0). Corresponding headers
+remain in the adapted Python files under Models/.
 
 python-idb (Willi Ballenthin)
 ----------------------------
 Portions related to IDB parsing helpers are adapted from
 https://github.com/williballenthin/python-idb
 License: Apache License 2.0
+
+Ghidra Java package names
+-------------------------
+Java sources under BinaryAnalysis/ghidra/src/com/bai are adapted from the
+HermesSim MIT lifting code. They are not a redistribution of BinAbsInspector
+(GPL-3.0). Do not mix GPL BinAbsInspector sources into this tree.

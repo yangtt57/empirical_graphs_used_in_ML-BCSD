@@ -10,7 +10,7 @@
   "explaining": {
     "is_explaining": true,
     "args": {
-      "outputdir": "${MLBCSD_RESULTS_ROOT}/EXPs/dfg-opcxxx/Output-dfg-opcxxx-ggnn--0423_154253/0/",
+      "outputdir": "${MLBCSD_RESULTS_ROOT}/EXPs/dfg-opcxxx/ggnn/0/",
       "explain_data_path": "${MLBCSD_DATA_ROOT}/Inputs/explain/fn/dfg_opc.pkl"
     }
   },

@@ -10,7 +10,7 @@
   "explaining": {
     "is_explaining": true,
     "args": {
-      "outputdir": "${MLBCSD_RESULTS_ROOT}/EXPs/acfg-opc200/Output-acfg-opc200--0423_151815/0/",
+      "outputdir": "${MLBCSD_RESULTS_ROOT}/EXPs/acfg-opc200/ggnn/0/",
       "explain_data_path": "${MLBCSD_DATA_ROOT}/Inputs/explain/fp/acfg_opc.pkl"
     }
   },

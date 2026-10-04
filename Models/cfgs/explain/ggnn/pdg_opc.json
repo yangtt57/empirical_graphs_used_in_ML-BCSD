@@ -10,7 +10,7 @@
   "explaining": {
     "is_explaining": true,
     "args": {
-      "outputdir": "${MLBCSD_RESULTS_ROOT}/EXPs/pdg-opcxxx/Output-pdg-opcxxx-ggnn--0429_212321/0/",
+      "outputdir": "${MLBCSD_RESULTS_ROOT}/EXPs/pdg-opcxxx/ggnn/0/",
       "explain_data_path": "${MLBCSD_DATA_ROOT}/Inputs/explain/pdg_opc.pkl"
     }
   },
@@ -23,7 +23,12 @@
     "cf_loss_weight": 0.0,
     "sim_loss_weight": 0.0,
     "fidelity_loss_weight": 1.0,
-    "train_ratios": [0.3, 0.5, 0.7, 0.9],
+    "train_ratios": [
+      0.3,
+      0.5,
+      0.7,
+      0.9
+    ],
     "batch_size": 50,
     "max_pairs": null
   }
