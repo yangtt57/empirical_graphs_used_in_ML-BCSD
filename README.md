@@ -14,14 +14,13 @@ Description of folders:
 - [Preprocess](/Preprocess/): contains scripts for graph normalization and encoding.
 - [Models](/Models/): contains the neural network model and related experiment configs.
 - [Postprocess](/Postprocess/): contains scripts for testing-pair generation, fast evaluation, and visualization.
-- [Binaries](/Binaries/): contains raw binaries of the datasets. You can download the binaries from [here](https://drive.google.com/drive/folders/1NaFT5AvnVcqj6ZNOq1TDg2_7nHjxAyjY?usp=drive_link).
-- [IDBs](/IDBs/): where the IDA Pro databases (IDBs) are stored after analysis. IDBs are generated via a Python script and IDA Pro. Available at [here](https://drive.google.com/drive/folders/1qjeGxS0ZocbctOoetHCg8Z42558JwhVz?usp=drive_link).
-- [GDBs](/GDBs/): where the Ghidra databases (GDBs) are stored after analysis. GDBs are generated via a Java script and Ghidra. Available at [here](https://drive.google.com/drive/folders/15WC0rRCzG5DswM5BS_Qf-ERxJur9Ci3_?usp=drive_link).
-- [DBs](/DBs/): contains description files and feature files (including the extracted graphs) of the datasets. Available at [here](https://drive.google.com/drive/folders/1yURsIUSDvDENW7Y_jaZ9kG7Cw58fHmBU?usp=drive_link).
-- [Inputs](/Inputs/): contains the inputs for the neural network models (the outputs of the preprocessing step). Available at [here](https://drive.google.com/drive/folders/1eRenw1qs2wy2lsY7n0vL_cGns30JOd8V?usp=drive_link).
-- [Outputs](/Outputs/): contains the outputs of the neural network models (checkpoint files, inferred embeddings, logs, and config files) and the outputs of fast evaluation (`summary_*.csv` and `*_MRR_Recall_max.csv` files). Available at [here](https://drive.google.com/drive/folders/1tZ1aP1u6t8Q3aiMVA0SrkVu9TgGxexXo?usp=drive_link).
+- [Binaries](/Binaries/): contains raw binaries of the datasets. 
+- [IDBs](/IDBs/): where the IDA Pro databases (IDBs) are stored after analysis. IDBs are generated via a Python script and IDA Pro. (https://drive.google.com/drive/folders/1qjeGxS0ZocbctOoetHCg8Z42558JwhVz?usp=drive_link).
+- [GDBs](/GDBs/): where the Ghidra databases (GDBs) are stored after analysis. GDBs are generated via a Java script and Ghidra. 
+- [DBs](/DBs/): contains description files and feature files (including the extracted graphs) of the datasets.
+- [Inputs](/Inputs/): contains the inputs for the neural network models (the outputs of the preprocessing step). 
+- [Outputs](/Outputs/): contains the outputs of the neural network models (checkpoint files, inferred embeddings, logs, and config files) and the outputs of fast evaluation (`summary_*.csv` and `*_MRR_Recall_max.csv` files). 
 
-You can download the whole artifact package from [here](https://drive.google.com/drive/folders/1C0nYCThX3jdDWygqMoOU6yX6H14hWAT0?usp=drive_link).
 
 ## How to reproduce the experiments
 
